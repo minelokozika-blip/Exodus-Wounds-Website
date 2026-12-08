@@ -1,0 +1,57 @@
+EXODUS WOUNDS — WEBSITE V0.1
+1. Extraia o ZIP inteiro.
+2. Abra index.html no navegador (não precisa instalar nada).
+3. Para publicar, coloque os arquivos em um repositório separado e configure GitHub Pages para a raiz da branch escolhida.
+
+Incluído: banner e portrait aprovados, HTML/CSS/JS, navegação responsiva, troca PT/EN, seções e estrutura de player.
+Pendente: logo oficial (título tipográfico provisório), artes dos reinos, mapa, demais portraits, gameplay, áudios e URLs oficiais.
+Configure as URLs e faixas em CONFIG no início de app.js. O player funciona quando os áudios estão presentes. Não há links falsos nem reprodução automática.
+Nenhum arquivo do repositório do jogo foi alterado.
+
+V0.2 — novas fichas bilíngues de regiões e personagens. O banner V0.1 foi preservado.
+Copie os arquivos oficiais do seu repositório local para a pasta assets deste site, renomeando como indicado:
+assets/menu/logo_oficial.png -> assets/logo_oficial.png
+assets/cinematics/prologo/06_taraquion.png -> assets/taraquion.png
+assets/backgrounds/quentale/quentale_panorama_v2.png -> assets/quentale.png
+assets/cinematics/prologo/02_hylem.png -> assets/hylem.png
+assets/ui/portraits/edehn_dialogo.png -> assets/edehn.png
+assets/ui/portraits/lysah_dialogo.png -> assets/lysah.png
+assets/ui/portraits/zaraki_dialogo.png -> assets/zaraki.png
+assets/ui/portraits/edyis_dialogo.png -> assets/edyis.png
+Portrait aprovado de Merily -> assets/merily.png (origem ainda não confirmada)
+Os arquivos acima não estão incluídos; a página funciona com substitutos tipográficos até serem copiados. O portrait Perin já está incluído. Não altere o repositório do jogo.
+
+V0.3: logo dourado recuperado da biblioteca; atlas interativo de sete regiões. Para exibir o mapa aprovado, copie-o como assets/earthnor.png. Os marcadores geográficos ainda dependem da validação do mapa. Merily: assets/quentale_merily/retrato.png -> assets/merily.png. Consulte ESTADO_DO_PROJETO.md para continuidade.
+
+V0.3.1: logotipo do banner também no cabeçalho.
+
+V0.4 — Cinzel SemiBold (títulos, menus e botões) e Alegreya Medium (textos). CSS prioriza fontes locais, com alternativa online Google Fonts e fallback Georgia. Os TTF originais não estão incluídos; copie assets/ui/fonts/Cinzel-SemiBold.ttf e assets/ui/fonts/Alegreya-Medium.ttf do jogo para assets/fonts do site para uso offline. Trilha sonora permanece pendente.
+
+
+V0.5: adicionado assets/earthnor.webp com o mapa oficial enviado no chat e marcadores interativos na seção Earthnor.
+
+V0.6 — arquivos oficiais faltantes: copiar do jogo para assets/ do site:
+assets/ui/portraits/edehn_dialogo.png -> edehn.png
+assets/ui/portraits/lysah_dialogo.png -> lysah.png
+assets/ui/portraits/zaraki_dialogo.png -> zaraki.png
+assets/ui/portraits/edyis_dialogo.png -> edyis.png
+assets/quentale_merily/retrato.png -> merily.png
+Artes de cenário aprovadas: taraquion.png, quentale.png, hylem.png. Os recortes do mapa são alternativas provisórias identificadas. Não foram usados arquivos genéricos.
+
+V0.7: 32 fichas, 22 portraits, filtros e busca.
+
+V0.9: quatro artes de Earthnor integradas aos cartões e ao atlas.
+
+V0.9.1: quatro ilustrações exclusivas aprovadas substituem as artes provisórias nos cartões e no atlas.
+
+
+V0.10 — Playlist oficial fornecida pelo usuário integrada via iframe do YouTube e link direto. Nenhum áudio local. Conteúdo da playlist, disponibilidade e permissão de incorporação não verificados ao vivo. Testar em servidor HTTP/HTTPS; file:// pode falhar por restrições do YouTube. Organização por ato e capas individuais pendentes de lista confirmada.
+
+V0.11 — Galeria com 10 capturas originais do usuário (menu e Ato I / Taraquion), WebP sem perdas, sem cortes, legendas PT/EN, ampliação e navegação por setas. V0.10 preservada. Teste visual no navegador pendente.
+
+V0.12 — V0.11 aprovada pelo usuário. Seção de distribuição bilíngue com acesso direto a Itch.io (https://ful3gend.itch.io/exodus-wounds) e Game Jolt (https://gamejolt.com/games/exoduswoundsgame/1122779), destaque equivalente e navegação Download. Links fornecidos pelo usuário; disponibilidade externa não verificada. Teste visual e publicação pendentes.
+
+
+V0.13.2: 13 localidades revisadas (Ocelia e Oceano dos Acquily possuem entradas separadas, total de 14 fichas). Exodus e Grande Deserto adicionados ao índice lateral sem inventar marcadores. Artes e coordenadas preservadas.
+
+V0.13.5 — povos (10), biblioteca (3 PDFs originais em PT, aviso de spoilers), trilogia em desenvolvimento. Arte Avinari aprovada; demais artes adiadas. Versão anterior preservada.

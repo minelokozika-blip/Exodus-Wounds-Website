@@ -1,0 +1,1 @@
+Copie da pasta assets/ui/fonts do jogo os arquivos Cinzel-SemiBold.ttf e Alegreya-Medium.ttf para esta pasta. Preserve os nomes. Os arquivos não são fornecidos neste pacote. Sem eles, o site tenta Google Fonts; offline utiliza Georgia.
